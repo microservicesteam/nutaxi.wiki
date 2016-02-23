@@ -14,4 +14,3 @@ Our goals:
 - learn service template pattern
 - learn API gateway
 - learn monitoring
-- 
