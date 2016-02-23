@@ -10,3 +10,4 @@ Marci:
 
 Balu:
 - NoSQL & SQL DB
+- Platform independent
