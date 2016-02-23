@@ -13,3 +13,5 @@ Our goals:
 - try consumer first approach
 - learn service template pattern
 - learn API gateway
+- learn monitoring
+- 
