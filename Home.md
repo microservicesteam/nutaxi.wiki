@@ -4,4 +4,6 @@ Welcome to the NuTaxi wiki!
 
 ## [[Goals|Goals]]
 
+# [[|Requirements|Requirements]]
+
 ## [[Resources|Resources]]
