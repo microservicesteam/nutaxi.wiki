@@ -1,9 +1,9 @@
 Our goals:
 
 Andor:
-- magas rendelkezesreallas
-- ms temaban hasznalatos patterneket hasznaljuk (osszes patternt felhasznalni)
-- hasznaljunk cloud-ot
+- high scalability
+- try "all" frequently used patterns in MS topic
+- use cloud
 
 Marci:
 - Distributed transactions
