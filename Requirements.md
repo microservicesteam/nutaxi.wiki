@@ -13,6 +13,9 @@
 2. I can list current travels
 3. I can cancel travels
 
+## As a system
+1. I am able to visualize the route
+
 # Advanced use cases
 ## As a client 
 1. I can choose from five of the closest drivers
