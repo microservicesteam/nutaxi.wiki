@@ -9,7 +9,7 @@ Our goals:
 - to use security
 - to apply machine learning
 - to apply chaos monkeys
-- continoues deployment
+- continuous deployment
 - try consumer first approach
 - learn service template pattern
 - learn API gateway
