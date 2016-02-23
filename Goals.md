@@ -1,3 +1,6 @@
 Our goals:
 
-Editted by marci
+Andor:
+- magas rendelkezesreallas
+- ms temaban hasznalatos patterneket hasznaljuk (osszes patternt felhasznalni)
+- hasznaljunk cloud-ot
