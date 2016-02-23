@@ -6,4 +6,6 @@ Welcome to the NuTaxi wiki!
 
 ## [[Requirements|Requirements]]
 
+## [[Model-brainstorm|Model-brainstorm]]
+
 ## [[Resources|Resources]]
