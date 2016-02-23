@@ -6,4 +6,4 @@
 * [dkartacs](https://github.com/dkartacs)
 * [kelemena](https://github.com/kelemena)
 * [janosmeszaros](https://github.com/janosmeszaros)
-* [szogibalu](https://github.com/szogibalu) [twitter](https://twitter.com/szogibalu)
+* [szogibalu](https://github.com/szogibalu) ([twitter](https://twitter.com/szogibalu))
