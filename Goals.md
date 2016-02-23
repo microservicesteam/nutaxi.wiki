@@ -1,13 +1,15 @@
 Our goals:
 
-Andor:
 - high scalability
 - try "all" frequently used patterns in MS topic
 - use cloud
-
-Marci:
 - Distributed transactions
-
-Balu:
 - NoSQL & SQL DB
-- Platform independent
+- to be platform independent
+- to use security
+- to apply machine learning
+- to apply chaos monkeys
+- continues deployment
+- try consumer first approach
+- learn service template pattern
+- learn API gateway
