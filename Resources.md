@@ -3,6 +3,7 @@
 ### Blog posts, Articles
 
 [Introduction by Martin Fowler](http://martinfowler.com/articles/microservices.html)
+
 [Introduction by Chris Richardson - 7 articles](https://www.nginx.com/blog/introduction-to-microservices)
 
 ## Newsletter
