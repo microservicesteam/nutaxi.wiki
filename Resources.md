@@ -12,6 +12,8 @@
 
 [Principles Of Microservices](https://www.youtube.com/watch?v=PFQnNFe27kU)
 
+[14 practical principle of Microservices](https://vimeo.com/105751281)
+
 [Software that Fits in Your Head](http://www.infoq.com/presentations/microservices-replaceability-consistency)
 
 [DDD and Microservices: At last, some boundaries!](https://vimeo.com/125769142)
