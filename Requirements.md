@@ -16,6 +16,12 @@
 # Advanced use cases
 ## As a client 
 1. I can choose from five of the closest drivers
+2. I can shout on a driver and stop the car like Hulk
+3. I can pay through my phone/card (paypal, ...)
+4. I can make an offer to the drivers
+5. I can provide feedback
 
 ## As a driver
 1. I can accept/reject drive based on feedbacks
+2. I can choose from multiple trips
+3. I can provide feedback
