@@ -9,7 +9,7 @@ Riak does not run on windows and since vmbox eats all them RAM we go for amazon 
 * Zoli promised to write a detailed guide how to shoot up an amazon aws instance so lets start from the fact that you have one.
 * Go enable the ports on the ec2 instance: In your console go NETWORK & SECURITY/ Security groups/ choose your named group/Edit/ add Custom TCP Rule/tcp/0-65000/my ip
 * Copy / install riak on the instance:
-** You can find riak kv distros at http://docs.basho.com/riak/latest/downloads/
+* * You can find riak kv distros at http://docs.basho.com/riak/latest/downloads/
 ** EC2 is a Red Hat enterprise edition (CentOs) so you grab http://s3.amazonaws.com/downloads.basho.com/riak/2.1/2.1.3/rhel/7/riak-2.1.3-1.el7.centos.x86_64.rpm
 ** You can use ssh or winscp to copy or just download from bash
 ** command for install rpm -Uvh filename
