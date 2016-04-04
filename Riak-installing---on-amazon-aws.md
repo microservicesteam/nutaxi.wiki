@@ -5,6 +5,8 @@ Goal:
 Sub-goals:
 * Riak nodes are reachable from multiple hosts (local, and from anywhere through http)
 
+TL;DR: http://docs.basho.com/riak/2.1.3/installing/amazon-web-services/
+
 Riak does not run on windows and since vmbox eats all them RAM we go for amazon aws cloud service:
 * Zoli promised to write a detailed guide how to shoot up an amazon aws instance so lets start from the fact that you have one.
 * Go enable the ports on the ec2 instance: In your console go NETWORK & SECURITY/ Security groups/ choose your named group/Edit/ add Custom TCP Rule/tcp/0-65000/my ip
