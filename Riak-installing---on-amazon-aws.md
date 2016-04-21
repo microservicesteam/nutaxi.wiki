@@ -27,3 +27,5 @@ Riak does not run on windows and since vmbox eats all them RAM we go for amazon 
   * sudo yum install nodejs npm --enablerepo=epel
   * sudo npm install http-server
  * then you can just command "hs" and it will create a static server serving the current directory (recursively)
+
+How to set up the cluster (there is no app.config in riak 2.x an up): https://docs.basho.com/riak/kv/2.0.2/using/running-a-cluster/
