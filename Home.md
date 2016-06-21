@@ -6,6 +6,8 @@ Welcome to the NuTaxi wiki!
 
 ## [[Requirements|Requirements]]
 
+## [[Design meetings|Design-meetings]]
+
 ## [[Model brainstorm|Model-brainstorm]]
 
 ## [[Resources|Resources]]
