@@ -11,3 +11,5 @@ Welcome to the NuTaxi wiki!
 ## [[Model brainstorm|Model-brainstorm]]
 
 ## [[Resources|Resources]]
+
+## [[Architecture|Architecture]]
