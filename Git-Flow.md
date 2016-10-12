@@ -1,4 +1,4 @@
-Guidelines
+Guidelines for Github
 
 * master is a protected branch
  * no commits are allowed to master
