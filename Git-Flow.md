@@ -3,7 +3,7 @@ Guidelines
 * master is a protected branch
  * no commits are allowed to master
 * every change should go through a pull request
-* accepted pull request always squashed and merged
+* accepted pull request always squashed and merged(use the button on the ui)
  * git fetch
  * git rebase -i origin/master
   * change the "pick"s to "s" from the second from the top
